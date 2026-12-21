@@ -266,3 +266,14 @@ tr.cancel td{opacity:.5;text-decoration:line-through}
 .addr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
 .addr:last-child{border-bottom:0}
 .bell[hidden],.count[hidden]{display:none!important}
+/* logos de paqueterías */
+.cb.lg{padding:4px 9px;min-height:24px}
+.cb.lg svg{display:block}
+.clogo.lg{border:1px solid rgba(0,0,0,.08)}
+.clogo.lg svg{display:block}
+.ltile{display:inline-grid;place-items:center;min-width:120px;height:60px;padding:0 16px;border-radius:12px;background:#fff;border:1px solid var(--line)}
+.ltile svg{display:block}
+.wm{font:800 italic 18px/1 "Inter Tight",sans-serif;letter-spacing:-.02em;white-space:nowrap}
+.carrow{gap:10px}
+@media(max-width:600px){.ltile{min-width:0;flex:1 1 calc(33% - 10px);height:52px;padding:0 10px}}
+@media(max-width:600px){.ltile .wm{font-size:14px!important}}
