@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Envío Shop</title>
+<meta name="claude:search" content="Demo de una plataforma para una tienda de paquetería que trabaja con varias paqueterías, con modo mostrador, caja, facturas y buscador rápido. Los clientes rastrean todos sus envíos en una página sencilla, activan avisos por WhatsApp y pre-registran paquetes. El negocio tiene un panel con envíos, cotizador que compara paqueterías con margen, recolecciones del día, clientes, plantillas de avisos y reportes. Estilo panel de control gris acero, negro y rojo, parecido a plataformas de rastreo y envío multi-paquetería.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css">
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header class="top"><div class="topin">
+  <a class="logo" href="#cliente" id="logo"><svg width="32" height="32" viewBox="0 0 34 34" aria-hidden="true"><path d="M17 3 30 10v14L17 31 4 24V10z" fill="#e8251a"/><path d="M4 10l13 7 13-7M17 17v14" stroke="#0b0c0d" stroke-width="2.2" fill="none"/></svg><span id="bizname">Envío Shop</span></a>
+  <div class="topr"><button class="bell" id="bell" aria-label="Notificaciones" hidden><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9M10 21h4"/></svg><span class="count" id="bellc" hidden></span></button><button class="bell" id="cmdk" aria-label="Buscar (Ctrl+K)" hidden><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-5-5"/></svg></button>
+  <div class="sw" role="group" aria-label="Cambiar vista">
+    <button id="v-cliente" aria-pressed="true">Clientes</button>
+    <button id="v-panel" aria-pressed="false">Mi negocio</button>
+  </div></div>
+</div></header>
+<main id="app"><p style="padding:40px 20px">Cargando…</p></main>
+<div id="drawer" class="drawer" hidden><div class="dback" data-act="close"></div><aside class="dpanel" role="dialog" aria-modal="true" id="dpanel"></aside></div>
+<div id="modal" class="modal" hidden><div class="dback" data-act="close"></div><div class="mbox" role="dialog" aria-modal="true" id="mbox"></div></div>
+<div class="toast" id="toast" role="status"></div>
+<script src="app.js"></script>
+</body>
+</html>
