@@ -1,0 +1,12 @@
+{
+  "name": "envio-shop",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Plataforma para redes de centros de envío multipaquetería",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server/index.js",
+    "demo": "node --disable-warning=ExperimentalWarning server/index.js --demo",
+    "test": "node --disable-warning=ExperimentalWarning --test test/*.test.js"
+  }
+}
